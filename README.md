@@ -1,9 +1,8 @@
 # AYNA
 
-**Vakıf Hizmetkârı Sanal Zeka**  
-Kurucu · Bilge Gökhan Kaya ([SATBAY](https://github.com/SATBAY))
+AYNA, insanların uzman yapay zekâ ajanlarıyla birlikte nasıl araştırma yürütebileceğini inceleyen bir Ar-Ge projesidir. Amacımız, bir çalışmaya başka bir gün ya da başka bir araçla devam eden kişinin kullandığı kaynağı, son doğruladığı bilgiyi ve hâlâ yanıt bekleyen soruyu kolayca bulabilmesidir.
 
-Bir araştırmaya yarın başka bir araçla devam ettiğimizde hangi kaynağa güvendiğimizi, nerede kaldığımızı ve hangi sorunun hâlâ açık olduğunu bulabilmeliyiz. AYNA bu ihtiyaçtan doğan, insanla birlikte çalışan uzman yapay zekâ ajanları için bir araştırma ve geliştirme projesidir.
+Kurucu · Bilge Gökhan Kaya ([SATBAY](https://github.com/SATBAY))
 
 [Proje sunumu · Türkçe ve English (PDF)](AYNA.pdf) · [English overview](#english-overview)
 
